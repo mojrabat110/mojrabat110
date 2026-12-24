@@ -1,0 +1,25 @@
+{
+ "name": "عدّاد الأدعية والزيارات",
+ "short_name": "الأدعية",
+ "lang": "ar",
+ "dir": "rtl",
+ "start_url": "duas.html",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#f7f3fd",
+ "theme_color": "#6d3fc0",
+ "icons": [
+  {
+   "src": "duas-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "duas-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}
